@@ -1,0 +1,13 @@
+# PyPI package name is python-chess; provides import "chess".
+python-chess>=1.10.0
+openai>=1.0.0
+anthropic>=0.18.0
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+pyyaml>=6.0
+jupyter>=1.0.0
+requests>=2.28.0
+pytest>=7.4.0
+fastapi>=0.100.0
+nicegui>=2.0.0

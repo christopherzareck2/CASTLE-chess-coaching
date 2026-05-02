@@ -1,0 +1,13 @@
+{
+  "castle_mean_cp_loss": 3457.66,
+  "castle_mean_selected_weakness_score": 0.8740860834264211,
+  "castle_mean_top2_coverage": 1.67,
+  "castle_top1_coverage_rate": 1.0,
+  "engine_mean_cp_loss": 3457.66,
+  "engine_mean_selected_weakness_score": 0.8740860834264211,
+  "engine_mean_top2_coverage": 1.67,
+  "engine_top1_coverage_rate": 1.0,
+  "evaluable_players": 5,
+  "skipped_players": 0,
+  "skipped_reasons": {}
+}

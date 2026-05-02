@@ -1,0 +1,25 @@
+# CASTLE Project Context
+
+## What this is
+An adaptive chess coaching system for MIT 16.460 (Algorithmic HRI).
+Solo project by Christopher Zareck.
+
+## Architecture
+Three components:
+1. Engine analysis: Stockfish via python-chess, per-move eval
+2. Bayesian player model: Beta-Binomial over concept proficiency vector
+3. Skill-conditioned LLM explanation: structured prompts to Claude/GPT-4
+
+## Concept categories
+King safety, tactical awareness, piece activity, pawn structure, development
+
+## Key design decisions
+- Rule-based concept classifier (no neural probes)
+- No model training required
+- Data from Lichess API
+- Python 3.10+, modern Stockfish 16
+
+## Code style
+- Clear function signatures with docstrings
+- Type hints
+- No unnecessary abstractions

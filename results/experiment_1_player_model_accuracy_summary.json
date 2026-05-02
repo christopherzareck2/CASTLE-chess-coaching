@@ -1,0 +1,17 @@
+{
+  "castle_top_1_accuracy": 0.0,
+  "castle_top_2_inclusion": 0.0,
+  "evaluable_players": 5,
+  "frequency_baseline_top_1_accuracy": 1.0,
+  "frequency_baseline_top_2_inclusion": 1.0,
+  "mean_rank_of_heldout_weakness": 5.0,
+  "priority_v1_mean_rank_of_heldout": 5.0,
+  "priority_v1_top_1_accuracy": 0.0,
+  "priority_v1_top_2_inclusion": 0.0,
+  "random_expected_accuracy": 0.2,
+  "skipped_players": 0,
+  "skipped_reasons": {},
+  "weakness_mean_rank_of_heldout": 1.0,
+  "weakness_top_1_accuracy": 1.0,
+  "weakness_top_2_inclusion": 1.0
+}

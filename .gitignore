@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local OS/editor files
+.DS_Store
+*.swp
+*.swo
+
+# Secrets and local overrides
+.env
+.env.*
+*.key
+credentials*.json
+config/local*.yaml
+config/local*.yml
+
+# Generated/local data
+data/players/**
+!data/players/.gitkeep
+data/lichess/**
+!data/lichess/.gitkeep
+data/results/**
+results/tmp/
+logs/
+
+# Large model/engine artifacts
+stockfish/
+*.nnue

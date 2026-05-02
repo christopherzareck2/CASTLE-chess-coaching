@@ -1,0 +1,1 @@
+"""CASTLE web GUI (NiceGUI)."""

@@ -1,0 +1,20 @@
+stockfish:
+  # Replace with an absolute path if Stockfish is not on your PATH.
+  path: "stockfish"
+  depth: 18
+  threads: 4
+  hash_mb: 256
+
+analysis:
+  error_threshold_cp: 50
+  blunder_threshold_cp: 200
+
+lichess:
+  max_games_per_player: 20
+  time_controls: ["blitz", "rapid", "classical"]
+
+llm:
+  # Explanation generation is optional. API keys should be set as environment
+  # variables, not stored in this file.
+  provider: "anthropic"
+  model: "claude-sonnet-4-20250514"

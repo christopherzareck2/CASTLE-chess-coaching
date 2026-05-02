@@ -1,0 +1,19 @@
+stockfish:
+  # Update this path for your machine before running analysis notebooks.
+  # If Stockfish is on your PATH, "stockfish" is sufficient.
+  path: "stockfish"
+  depth: 18
+  threads: 4
+  hash_mb: 256
+
+analysis:
+  error_threshold_cp: 50
+  blunder_threshold_cp: 200
+
+lichess:
+  max_games_per_player: 20
+  time_controls: ["blitz", "rapid", "classical"]
+
+llm:
+  provider: "anthropic"
+  model: "claude-sonnet-4-20250514"
